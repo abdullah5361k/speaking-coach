@@ -1,0 +1,11 @@
+{
+  "name": "speaking-coach",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "docker compose up --build",
+    "dev:web": "npm run dev --prefix apps/web",
+    "lint:web": "npm run lint --prefix apps/web"
+  }
+}
+
